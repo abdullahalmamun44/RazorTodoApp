@@ -10,6 +10,6 @@ namespace RazorTodoApp.Models
         [StringLength(100)]
         public string Title { get; set; } = string.Empty;
 
-        public bool IsDone { get; set; }
+        public bool IsDone { get; set;  }
     }
 }

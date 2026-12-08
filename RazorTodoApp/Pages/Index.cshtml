@@ -1,10 +1,48 @@
 ﻿@page
 @model IndexModel
 @{
-    ViewData["Title"] = "Home page";
+    ViewData["Title"] = "Clothing Store";
 }
 
-<div class="text-center">
-    <h1 class="display-4">Welcome</h1>
-    <p>Learn about <a href="https://learn.microsoft.com/aspnet/core">building Web apps with ASP.NET Core</a>.</p>
+<div class="hero">
+    <h1>Welcome to LuxeWear</h1>
+    <p class="lead">Discover the latest trends in fashion.</p>
+</div>
+
+<div class="product-grid">
+    <div class="product-card">
+        <div class="product-image">Image: T-Shirt</div>
+        <div class="product-info">
+            <div class="product-title">Classic White Tee</div>
+            <div class="product-price">$29.99</div>
+            <a href="#" class="btn-add">Add to Cart</a>
+        </div>
+    </div>
+
+    <div class="product-card">
+        <div class="product-image">Image: Jeans</div>
+        <div class="product-info">
+            <div class="product-title">Slim Fit Jeans</div>
+            <div class="product-price">$59.99</div>
+            <a href="#" class="btn-add">Add to Cart</a>
+        </div>
+    </div>
+
+    <div class="product-card">
+        <div class="product-image">Image: Jacket</div>
+        <div class="product-info">
+            <div class="product-title">Leather Jacket</div>
+            <div class="product-price">$129.99</div>
+            <a href="#" class="btn-add">Add to Cart</a>
+        </div>
+    </div>
+    
+    <div class="product-card">
+        <div class="product-image">Image: Sneakers</div>
+        <div class="product-info">
+            <div class="product-title">Urban Sneakers</div>
+            <div class="product-price">$89.99</div>
+            <a href="#" class="btn-add">Add to Cart</a>
+        </div>
+    </div>
 </div>
