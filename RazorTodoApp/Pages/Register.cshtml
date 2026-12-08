@@ -1,0 +1,33 @@
+﻿@page
+@model RazorTodoApp.Pages.RegisterModel
+@{
+    ViewData["Title"] = "Create Account";
+}
+
+<div class="row justify-content-center mt-5">
+    <div class="col-md-5">
+        <div class="card shadow">
+            <div class="card-body p-4">
+                <h3 class="text-center mb-4">Create an Account</h3>
+                <form method="post">
+                    <div class="mb-3">
+                        <label>Username</label>
+                        <input type="text" name="Username" class="form-control" required />
+                    </div>
+                    <div class="mb-3">
+                        <label>Password</label>
+                        <input type="password" name="Password" class="form-control" required />
+                    </div>
+                    <button type="submit" class="btn btn-success w-100">Register</button>
+                    @if (!string.IsNullOrEmpty(Model.ErrorMessage))
+                    {
+                        <p class="text-danger mt-2 text-center">@Model.ErrorMessage</p>
+                    }
+                </form>
+                <div class="text-center mt-3">
+                    <a asp-page="/Login">Already have an account? Login here.</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
